@@ -1,0 +1,14 @@
+{
+  "appId": "br.com.sg2s.aet",
+  "appName": "SG2S AET NR-17",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}

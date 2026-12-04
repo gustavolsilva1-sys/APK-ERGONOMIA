@@ -1,0 +1,16 @@
+{
+  "name": "sg2s-aet-nr17-apk",
+  "version": "1.0.0",
+  "description": "Aplicativo Android (APK) SG2S para Análise Ergonômica do Trabalho (NR-17 / NR-1) offline com IA Gemini, impressão PDF e Word.",
+  "private": true,
+  "scripts": {
+    "android:init": "npx cap add android && node scripts/configure-android.js && npx cap sync android",
+    "android:sync": "node scripts/configure-android.js && npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/cli": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  }
+}
